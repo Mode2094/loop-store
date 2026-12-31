@@ -75,3 +75,7 @@ Background generated using the built-in image tool. Prompt: one coherent airy LO
 ## Mobile swipe-first navigation
 
 On phones, hidden side arrow buttons, large entry card and fullscreen tool leave the shop scene unobstructed. Spatial department labels still open sections directly; the existing sections list remains an accessible tap alternative. A one-time hand cue demonstrates horizontal swiping and disappears immediately on drag or after 6.5 seconds, persisted locally. It never moves the camera. A noninteractive position indicator and faint edge hints show orientation; edge hints disappear at limits. Reduced-motion disables hand animation. Desktop controls are unchanged. Tests: `node tests/mobile-swipe.test.cjs`.
+
+---
+
+**Case study:** https://engmohammad.com/work/loop-storefront/
